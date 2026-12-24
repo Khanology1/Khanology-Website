@@ -3,111 +3,228 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Khanology Digital Solutions — Digital Products & Services</title>
-<meta name="description" content="Khanology Digital Solutions: single-page websites, digital business cards, UGC video ads, bulk SMS software and social media marketing for Pakistani businesses. Order on WhatsApp 0370 3842554.">
+<title>Khanology Digital Solutions | Websites, Digital Cards, UGC Ads Pakistan</title>
+<meta name="description" content="Khanology Digital Solutions Pakistan: Single-page websites Rs 3,999 se, Digital Business Cards Rs 1,199, UGC Video Ads, Khanetic Bulk SMS Sender aur Social Media Marketing. Lahore based, WhatsApp order 0370 3842554.">
+<meta name="keywords" content="Khanology, website design Pakistan, sasti website, digital business card Pakistan, UGC ads Pakistan, bulk SMS software, social media marketing Lahore, small business website">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://khanology1.github.io/Khanology-Website/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khanology Digital Solutions — Digital Products & Services">
+<meta property="og:description" content="Business barhana hai? Hum hain na! Websites, Digital Cards, UGC Ads aur Social Media Marketing Pakistan ke businesses ke liye.">
+<meta property="og:url" content="https://khanology1.github.io/Khanology-Website/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Khanology Digital Solutions","description":"Digital products and services for Pakistani businesses: websites, digital business cards, UGC ads, bulk SMS software, social media marketing.","url":"https://khanology1.github.io/Khanology-Website/","telephone":"+923703842554","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},"sameAs":["https://www.instagram.com/khanology1/"]}
+</script>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#0a0a0a;color:#fff}
-header{position:sticky;top:0;background:#111;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #e50914;z-index:10}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif;scroll-behavior:smooth}
+body{background:#070707;color:#fff;overflow-x:hidden}
+header{position:sticky;top:0;background:rgba(10,10,10,.92);backdrop-filter:blur(10px);padding:14px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #e50914;z-index:50}
 .logo{font-size:28px;font-weight:900;letter-spacing:1px}.logo span{color:#e50914}
-.logo small{display:block;font-size:10px;letter-spacing:3px;color:#ccc;font-weight:600}
-.btn{background:#25d366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block}
-.btn.red{background:#e50914}
-.hero{padding:80px 6%;text-align:center;background:radial-gradient(circle at 50% 0,#3a0005,#0a0a0a 70%)}
-.hero h1{font-size:clamp(34px,6vw,64px);line-height:1.1}.hero h1 span{color:#e50914}
-.hero p{color:#ddd;margin:20px auto;max-width:700px;font-size:18px}
-section{padding:60px 6%}
-h2{text-align:center;font-size:36px;margin-bottom:35px}h2 span{color:#e50914}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:1200px;margin:auto}
-.card{background:#161616;border:1px solid #2a2a2a;border-radius:18px;padding:28px}
-.card:hover{border-color:#e50914;transform:translateY(-4px);transition:.25s}
-.card h3{font-size:22px;margin-bottom:12px}.card p{color:#ccc;line-height:1.6}
-.price{font-size:32px;font-weight:900;color:#e50914;margin:16px 0 4px}
+.logo small{display:block;font-size:10px;letter-spacing:3px;color:#ccc}
+nav a{color:#fff;text-decoration:none;margin:0 14px;font-weight:600}nav a:hover{color:#e50914}
+.btn{background:#25d366;color:#fff;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;transition:.25s}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 30px rgba(37,211,102,.35)}
+.btn.red{background:#e50914}.btn.red:hover{box-shadow:0 12px 30px rgba(229,9,20,.45)}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 6%;background:radial-gradient(circle at 50% -10%,#5a0008,#070707 65%);position:relative}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(229,9,20,.16);filter:blur(70px);animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-35px)}}
+.hero>*{position:relative;animation:up .9s ease both}
+@keyframes up{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
+.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.05}.hero h1 span{color:#e50914}
+.hero p{color:#ddd;margin:22px auto;max-width:760px;font-size:19px;line-height:1.7}
+.typing{color:#ffb3b8;font-weight:800;font-size:20px;min-height:28px}
+.ticker{background:#e50914;padding:12px;overflow:hidden;white-space:nowrap;font-weight:800}
+.ticker div{display:inline-block;animation:tick 22s linear infinite}
+@keyframes tick{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+section{padding:70px 6%}
+h2{text-align:center;font-size:clamp(30px,5vw,44px);margin-bottom:38px}h2 span{color:#e50914}
+.filters{text-align:center;margin-bottom:28px}
+.filters button{background:#1a1a1a;color:#fff;border:1px solid #333;padding:10px 20px;border-radius:25px;margin:5px;cursor:pointer;font-weight:700}
+.filters button.active,.filters button:hover{background:#e50914}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;max-width:1250px;margin:auto}
+.card{background:linear-gradient(160deg,#181818,#101010);border:1px solid #2b2b2b;border-radius:20px;padding:30px;transition:.3s;opacity:0;transform:translateY(30px)}
+.card.show{opacity:1;transform:none}
+.card:hover{border-color:#e50914;transform:translateY(-7px);box-shadow:0 20px 45px rgba(229,9,20,.18)}
+.icon{font-size:42px;margin-bottom:14px}
+.card h3{font-size:23px;margin-bottom:12px}.card p,.card li{color:#ccc;line-height:1.65}
+.card ul{margin:14px 0 0 18px}
+.price{font-size:34px;font-weight:900;color:#e50914;margin:18px 0 4px}
 .old{text-decoration:line-through;color:#888;font-size:17px}
-.note{color:#ffb3b8;font-size:14px;margin-top:8px;line-height:1.5}
-.card .btn{margin-top:18px}
-.steps{max-width:900px;margin:auto;display:grid;gap:16px}
-.step{background:#161616;padding:22px;border-radius:14px;border-left:5px solid #e50914}
-footer{background:#111;text-align:center;padding:35px 6%;color:#bbb;border-top:2px solid #e50914}
-.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:15px 20px;border-radius:40px;text-decoration:none;font-weight:800;box-shadow:0 8px 25px rgba(0,0,0,.5)}
+.note{color:#ffb3b8;font-size:14px;margin-top:9px;line-height:1.55}
+.card .btn{margin-top:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;max-width:1000px;margin:auto;text-align:center}
+.stat{background:#141414;border-radius:18px;padding:30px;border:1px solid #2a2a2a}
+.stat b{font-size:42px;color:#e50914;display:block}
+.steps{max-width:950px;margin:auto;display:grid;gap:16px}
+.step{background:#141414;padding:24px;border-radius:16px;border-left:6px solid #e50914;line-height:1.6}
+.faq{max-width:900px;margin:auto;display:grid;gap:14px}
+details{background:#141414;border:1px solid #2a2a2a;border-radius:14px;padding:20px}
+summary{cursor:pointer;font-weight:800;font-size:18px}
+details p{color:#ccc;margin-top:12px;line-height:1.65}
+.lead{max-width:760px;margin:auto;background:#141414;border:1px solid #e50914;border-radius:22px;padding:34px}
+.lead input,.lead select,.lead textarea{width:100%;padding:15px;margin:9px 0;border-radius:12px;border:1px solid #333;background:#0d0d0d;color:#fff;font-size:16px}
+.lead button{width:100%;border:0;cursor:pointer;font-size:17px}
+footer{background:#0d0d0d;text-align:center;padding:40px 6%;color:#bbb;border-top:2px solid #e50914;line-height:1.8}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:16px 22px;border-radius:40px;text-decoration:none;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.55);z-index:60;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media(max-width:760px){nav{display:none}.hero{min-height:82vh}}
 </style>
 </head>
 <body>
 <header>
 <div class="logo"><span>K</span>HANOLOGY<small>DIGITAL PRODUCTS &amp; SERVICES</small></div>
-<a class="btn" href="https://wa.me/923703842554">WhatsApp Order</a>
+<nav><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#order">Order</a></nav>
+<a class="btn" href="https://wa.me/923703842554">WhatsApp</a>
 </header>
 
+<main>
 <div class="hero">
 <h1>Business barhana hai?<br><span>Hum hain na!</span></h1>
-<p>Websites, Digital Business Cards, UGC Ads, Bulk SMS aur Social Media Marketing — Pakistani businesses ke liye sasti aur professional digital services.</p>
+<p class="typing" id="typing"></p>
+<p>Websites, Digital Business Cards, UGC Video Ads, Bulk SMS Software aur Social Media Marketing — Pakistani chhote businesses ke liye professional, sasti aur fast digital services.</p>
+<div>
 <a class="btn red" href="#services">Services Dekhein</a>
 <a class="btn" href="https://wa.me/c/923703842554">WhatsApp Catalog</a>
 </div>
+</div>
+
+<div class="ticker"><div>🔥 Website sirf Rs 3,999 &nbsp;•&nbsp; Digital Card Rs 1,199 &nbsp;•&nbsp; UGC Ad Rs 1,199 &nbsp;•&nbsp; Bulk SMS Sender Rs 4,999 &nbsp;•&nbsp; Order WhatsApp 0370 3842554</div></div>
 
 <section id="services">
-<h2>Hamari <span>Services</span></h2>
-<div class="grid">
+<h2>Hamari <span>Services &amp; Prices</span></h2>
+<div class="filters">
+<button class="active" onclick="filterCards('all',this)">Sab</button>
+<button onclick="filterCards('website',this)">Websites</button>
+<button onclick="filterCards('marketing',this)">Marketing</button>
+<button onclick="filterCards('software',this)">Software</button>
+</div>
+<div class="grid" id="grid">
 
-<div class="card">
+<article class="card" data-cat="website"><div class="icon">🌐</div>
 <h3>Single-Page Website (Budget)</h3>
-<p>Mobile responsive, live website apke business ke liye. Delivery 1–2 din. Pehle saal 1 free update.</p>
+<p>Apke business ki live, mobile responsive website.</p>
+<ul><li>Delivery 1–2 din</li><li>Pehle saal 1 free update</li><li>Extra updates Rs 700–1,000</li><li>Annual charges Rs 2,000/year</li></ul>
 <div class="price">Rs 3,999 <span class="old">Rs 9,999</span></div>
 <p class="note">Custom domain/hosting shamil nahi hai. Domain/hosting package ki details WhatsApp par milegi.</p>
-<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Budget%20Website%20Rs%203999%20chahiye">Order Karein</a>
-</div>
+<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Budget%20Website%20Rs%203999%20chahiye">Order Karein</a></article>
 
-<div class="card">
-<h3>Single-Page Website (Domain + Hosting)</h3>
-<p>Custom domain aur hosting pehle saal shamil, SSL ke saath. Delivery 1–2 din. Pehle saal 1 free update.</p>
+<article class="card" data-cat="website"><div class="icon">🚀</div>
+<h3>Website (Domain + Hosting)</h3>
+<p>Custom domain aur hosting pehle saal shamil, SSL ke saath.</p>
+<ul><li>Delivery 1–2 din</li><li>Pehle saal 1 free update</li><li>Extra updates Rs 800–1,200</li><li>Renewal market rates se</li></ul>
 <div class="price">Rs 7,999 <span class="old">Rs 14,999</span></div>
-<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Domain%20Hosting%20Website%20Rs%207999%20chahiye">Order Karein</a>
-</div>
+<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Domain%20Hosting%20Website%20Rs%207999%20chahiye">Order Karein</a></article>
 
-<div class="card">
+<article class="card" data-cat="marketing"><div class="icon">💳</div>
 <h3>Clickable Digital Business Card</h3>
-<p>WhatsApp, email aur QR se share karein. Photos, videos, logo — kabhi bhi update ho sakta hai.</p>
+<p>Paper card khatam, clickable card shuru!</p>
+<ul><li>WhatsApp / Email / QR share</li><li>Photos, videos aur logo</li><li>Kabhi bhi update ho sakta hai</li></ul>
 <div class="price">Rs 1,199 <span class="old">Rs 2,999</span></div>
-<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Digital%20Business%20Card%20Rs%201199%20chahiye">Order Karein</a>
-</div>
+<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Digital%20Business%20Card%20Rs%201199%20chahiye">Order Karein</a></article>
 
-<div class="card">
+<article class="card" data-cat="marketing"><div class="icon">🎬</div>
 <h3>Custom UGC Video Ads</h3>
-<p>60 second se kam, Full HD ads Instagram, TikTok aur Facebook ke liye. Voiceover kisi bhi language mein.</p>
+<p>Instagram, TikTok aur Facebook ke liye scroll-stopping ads.</p>
+<ul><li>60 second se kam, Full HD</li><li>Voiceover kisi bhi language mein</li><li>Custom character / face option</li></ul>
 <div class="price">Rs 1,199 <span class="old">Rs 2,499</span></div>
-<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20UGC%20Video%20Ad%20Rs%201199%20chahiye">Order Karein</a>
-</div>
+<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20UGC%20Video%20Ad%20Rs%201199%20chahiye">Order Karein</a></article>
 
-<div class="card">
+<article class="card" data-cat="software"><div class="icon">📩</div>
 <h3>Khanetic Bulk SMS Sender</h3>
-<p>PC se Android phone ke SIM ke through bulk SMS. Excel import, name tags, multi-device rotation. 1,000 free software credits.</p>
+<p>PC se Android phone ke SIM ke through bulk SMS bhejein.</p>
+<ul><li>Excel import, {name} tags</li><li>Multi-device rotation</li><li>SIM safety delays</li><li>1,000 free software credits</li></ul>
 <div class="price">Rs 4,999 <span class="old">Rs 9,999</span></div>
-<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Khanetic%20Bulk%20SMS%20Sender%20Rs%204999%20chahiye">Order Karein</a>
-</div>
+<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Khanetic%20Bulk%20SMS%20Sender%20Rs%204999%20chahiye">Order Karein</a></article>
 
-<div class="card">
+<article class="card" data-cat="marketing"><div class="icon">📱</div>
 <h3>Social Media Marketing</h3>
-<p>Page management, content strategy, organic growth aur paid ads — apke business ke hisaab se custom package.</p>
+<p>Page hai, lekin growth nahi? Hum sambhalte hain.</p>
+<ul><li>Page management &amp; optimization</li><li>Short-form content strategy</li><li>Organic growth + paid ads</li></ul>
 <div class="price">Custom Package</div>
-<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Social%20Media%20Marketing%20ki%20details%20chahiye">Details Lein</a>
-</div>
+<a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Social%20Media%20Marketing%20ki%20details%20chahiye">Details Lein</a></article>
 
 </div>
 </section>
 
 <section>
+<h2>Khanology <span>Numbers Mein</span></h2>
+<div class="stats">
+<div class="stat"><b data-count="6">0</b>Digital Services</div>
+<div class="stat"><b data-count="1199">0</b>Rs se Shuruaat</div>
+<div class="stat"><b data-count="2">0</b>Din Website Delivery</div>
+<div class="stat"><b data-count="1000">0</b>Free SMS Credits</div>
+</div>
+</section>
+
+<section id="process">
 <h2>Kaam <span>Kaise Hoga?</span></h2>
 <div class="steps">
 <div class="step"><b>1. WhatsApp par message karein</b> — 0370 3842554 par apni service select karein.</div>
 <div class="step"><b>2. Details dein</b> — business ki malumat, logo aur photos bhej dein.</div>
-<div class="step"><b>3. Delivery lein</b> — website 1–2 din mein live, baqi services jald tayyar.</div>
+<div class="step"><b>3. Hum banate hain</b> — design aur content tayyar karke dikhate hain.</div>
+<div class="step"><b>4. Delivery lein</b> — website 1–2 din mein live, baqi services jald tayyar.</div>
 </div>
 </section>
 
+<section id="faq">
+<h2>Aksar <span>Sawal</span></h2>
+<div class="faq">
+<details><summary>Rs 3,999 website mein domain/hosting shamil hai?</summary><p>Nahi, Budget package mein custom domain/hosting shamil nahi hai. Domain/hosting package ki details WhatsApp par milegi. Domain + hosting wala package Rs 7,999 hai.</p></details>
+<details><summary>Website kitne din mein milegi?</summary><p>Single-page website aam tor par 1–2 din mein live ho jati hai.</p></details>
+<details><summary>Order kaise karun?</summary><p>WhatsApp 0370 3842554 par message karein ya neeche wala form bharein, form seedha WhatsApp par bhej dega.</p></details>
+<details><summary>Social Media Marketing ki price kya hai?</summary><p>Ye custom package hai, price apke business aur kaam ke hisaab se WhatsApp par tay hogi.</p></details>
+</div>
+</section>
+
+<section id="order">
+<h2>Abhi <span>Order Karein</span></h2>
+<form class="lead" onsubmit="sendLead(event)">
+<input id="name" placeholder="Apka naam" required>
+<input id="biz" placeholder="Business ka naam">
+<select id="service">
+<option>Budget Website — Rs 3,999</option>
+<option>Domain + Hosting Website — Rs 7,999</option>
+<option>Digital Business Card — Rs 1,199</option>
+<option>UGC Video Ad — Rs 1,199</option>
+<option>Khanetic Bulk SMS Sender — Rs 4,999</option>
+<option>Social Media Marketing — Custom</option>
+</select>
+<textarea id="msg" rows="3" placeholder="Kuch aur batana hai? (optional)"></textarea>
+<button class="btn" type="submit">WhatsApp Par Bhejein</button>
+</form>
+</section>
+</main>
+
 <footer>
 <p><b>KHANOLOGY</b> — Digital Products &amp; Services</p>
-<p>WhatsApp: 0370 3842554 | Instagram: @khanology1</p>
+<p>WhatsApp: <a href="https://wa.me/923703842554" style="color:#25d366">0370 3842554</a> | Instagram: @khanology1 | Lahore, Pakistan</p>
+<p>© 2026 Khanology Digital Solutions</p>
 </footer>
-<a class="wa" href="https://wa.me/923703842554">WhatsApp</a>
+<a class="wa" href="https://wa.me/923703842554">💬 WhatsApp</a>
+
+<script>
+const words=["Websites jo customer layein 🌐","Digital Cards jo yaad rahein 💳","UGC Ads jo sale karwayein 🎬","Social Media jo grow kare 📱"];
+let wi=0,ci=0,del=false;const t=document.getElementById('typing');
+setInterval(()=>{const w=words[wi];t.textContent=w.slice(0,ci);if(!del){ci++;if(ci>w.length){del=true;ci=w.length}}else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length}}},75);
+
+function filterCards(cat,btn){
+document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+document.querySelectorAll('.card').forEach(c=>{c.style.display=(cat==='all'||c.dataset.cat===cat)?'block':'none'});
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});
+document.querySelectorAll('.card').forEach(c=>io.observe(c));
+
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+if(!e.isIntersecting)return;const el=e.target,target=+el.dataset.count;let n=0;
+const step=Math.max(1,Math.ceil(target/60));
+const iv=setInterval(()=>{n+=step;if(n>=target){n=target;clearInterval(iv)}el.textContent=n.toLocaleString()},25);
+cio.unobserve(el)}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+function sendLead(e){e.preventDefault();
+const text=`Assalam-o-Alaikum Khanology!%0ANaam: ${encodeURIComponent(name.value)}%0ABusiness: ${encodeURIComponent(biz.value)}%0AService: ${encodeURIComponent(service.value)}%0AMessage: ${encodeURIComponent(msg.value)}`;
+window.open('https://wa.me/923703842554?text='+text,'_blank');}
+</script>
 </body>
 </html>
