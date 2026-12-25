@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,186 +12,312 @@
 <meta property="og:title" content="Khanology Digital Solutions — Business barhana hai? Hum hain na!">
 <meta property="og:description" content="Websites, digital cards, UGC ads and social media marketing for Pakistani businesses.">
 <meta property="og:url" content="https://khanology1.github.io/Khanology-Website/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://khanology1.github.io/Khanology-Website/images/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b0b0f'/%3E%3Ctext x='50' y='72' font-size='68' font-family='Arial' font-weight='900' fill='%23e50914' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/hero.webp">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://khanology1.github.io/Khanology-Website/#business","name":"Khanology Digital Solutions","url":"https://khanology1.github.io/Khanology-Website/","telephone":"+923703842554","priceRange":"PKR 1,199 - PKR 7,999","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},"sameAs":["https://www.instagram.com/khanology1/","https://github.com/Khanology1"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the Rs 3,999 website include domain and hosting?","acceptedAnswer":{"@type":"Answer","text":"No. The Budget package does not include a custom domain or hosting. Details of the domain and hosting package are available on WhatsApp. The Domain + Hosting package is Rs 7,999."}},{"@type":"Question","name":"How long does a website take?","acceptedAnswer":{"@type":"Answer","text":"A single-page website is normally delivered in 1 to 2 days after receiving business details."}},{"@type":"Question","name":"How can I order?","acceptedAnswer":{"@type":"Answer","text":"Message Khanology on WhatsApp at 0370 3842554 or use the order form on this website."}}]}]}
 </script>
 <style>
 :root{--red:#e50914;--dark:#0b0b0f;--ink:#17171c;--muted:#5f6470;--line:#e8e8ec;--soft:#f7f7f9;--green:#128c4a;--radius:20px}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{text-decoration:none;color:inherit}img,svg{max-width:100%}.wrap{width:min(1180px,92%);margin:auto}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=ur] body{font-family:"Noto Nastaliq Urdu","Segoe UI",system-ui,serif;line-height:2}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}.wrap{width:min(1180px,92%);margin:auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:6px}
 .topbar{background:var(--dark);color:#fff;font-size:13px;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.topbar b{color:#ff5964}
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px}
 .logo{line-height:1}.logo strong{font-size:27px;letter-spacing:.5px}.logo strong span{color:var(--red)}.logo small{display:block;font-size:9px;letter-spacing:3.2px;color:var(--muted);font-weight:700;margin-top:4px}
-.menu{display:flex;gap:28px;font-weight:650;font-size:15px}.menu a:hover{color:var(--red)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;border-radius:999px;padding:13px 24px;font-weight:800;font-size:15px;transition:transform .2s,box-shadow .2s;background:var(--red);color:#fff}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(229,9,20,.25)}
+.menu{display:flex;gap:26px;font-weight:650;font-size:15px}.menu a{position:relative;padding:4px 0}.menu a:after{content:"";position:absolute;inset-inline-start:0;bottom:0;height:3px;width:0;background:var(--red);border-radius:9px;transition:width .3s}.menu a:hover{color:var(--red)}.menu a:hover:after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.lang-toggle{display:flex;border:2px solid var(--dark);border-radius:999px;overflow:hidden;background:#fff}
+.lang-toggle button{border:0;background:transparent;padding:8px 14px;font-weight:850;cursor:pointer;font-size:14px;color:var(--dark);transition:background .25s,color .25s}
+.lang-toggle button.active{background:var(--red);color:#fff}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;border-radius:999px;padding:13px 24px;font-weight:800;font-size:15px;transition:transform .2s,box-shadow .2s;background:var(--red);color:#fff}
+.btn:after{content:"";position:absolute;top:0;inset-inline-start:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:inset-inline-start .55s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(229,9,20,.25)}.btn:hover:after{inset-inline-start:130%}
 .btn.green{background:var(--green)}.btn.green:hover{box-shadow:0 12px 28px rgba(18,140,74,.25)}
 .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
-.burger{display:none;background:none;border:0;font-size:28px;cursor:pointer}
-.hero{background:radial-gradient(900px 500px at 85% -10%,rgba(229,9,20,.38),transparent 60%),linear-gradient(135deg,#09090d,#15151d);color:#fff;padding:88px 0 76px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.burger{display:none;background:none;border:0;font-size:28px;cursor:pointer;color:var(--ink)}
+.hero{position:relative;background:radial-gradient(900px 500px at 85% -10%,rgba(229,9,20,.38),transparent 60%),linear-gradient(135deg,#09090d,#15151d);color:#fff;padding:84px 0 70px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(229,9,20,.35),transparent 65%);top:-180px;inset-inline-end:-120px;animation:pulse 7s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.18);opacity:1}}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero-copy>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.hero-copy>*:nth-child(2){animation-delay:.1s}.hero-copy>*:nth-child(3){animation-delay:.2s}.hero-copy>*:nth-child(4){animation-delay:.3s}.hero-copy>*:nth-child(5){animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 .eyebrow{display:inline-block;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:750;color:#ffd7da;margin-bottom:22px}
-h1{font-size:clamp(40px,6vw,68px);line-height:1.04;letter-spacing:-1.5px}h1 span{color:#ff2633}
+h1{font-size:clamp(40px,6vw,66px);line-height:1.08;letter-spacing:-1px}
+html[lang=ur] h1{line-height:1.7;letter-spacing:0}
+h1 span{background:linear-gradient(90deg,#ff2633,#ff7a59,#ff2633);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
 .lead{color:#d7d7de;font-size:19px;margin:24px 0 30px;max-width:640px}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap}.trust{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;color:#cfcfd6;font-size:14px}.trust b{color:#fff;display:block;font-size:20px}
-.phone{justify-self:center;width:min(340px,88vw);background:#111;border:1px solid #333;border-radius:38px;padding:14px;box-shadow:0 35px 80px rgba(0,0,0,.5);transform:rotate(2deg)}
-.screen{background:linear-gradient(180deg,#fff,#f4f4f7);color:var(--ink);border-radius:28px;padding:24px;min-height:520px}
-.screen .mini{font-weight:900;font-size:22px}.screen .mini span{color:var(--red)}
-.mock-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:16px;box-shadow:0 10px 25px rgba(0,0,0,.06)}
-.mock-card b{display:block}.mock-price{color:var(--red);font-weight:900;font-size:22px}
-.bar{height:9px;background:#eee;border-radius:99px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red);border-radius:99px;animation:grow 2.4s ease both}
-@keyframes grow{from{width:0}}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:#cfcfd6;font-size:14px}.trust b{color:#fff;display:block;font-size:21px}
+.hero-media{position:relative;animation:rise .9s .25s cubic-bezier(.2,.7,.2,1) both}
+.hero-media img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:28px;border:1px solid rgba(255,255,255,.18);box-shadow:0 35px 80px rgba(0,0,0,.55)}
+.chip{position:absolute;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:13px;font-weight:750;animation:float 5s ease-in-out infinite}
+.chip b{display:block;color:var(--red);font-size:19px}
+.chip.c1{top:22px;inset-inline-start:-14px}.chip.c2{bottom:26px;inset-inline-end:-10px;animation-delay:1.4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+.ticker{background:var(--red);color:#fff;overflow:hidden;padding:13px 0;font-weight:850;white-space:nowrap}
+.ticker-track{display:inline-block;animation:tick 26s linear infinite}
+.ticker span{margin:0 26px}.ticker i{font-style:normal;opacity:.65}
+@keyframes tick{to{transform:translateX(-50%)}}
+html[dir=rtl] .ticker-track{animation-name:tickr}@keyframes tickr{to{transform:translateX(50%)}}
 section{padding:84px 0}.soft{background:var(--soft)}
 .kicker{text-align:center;color:var(--red);font-weight:900;letter-spacing:2.5px;font-size:13px;text-transform:uppercase}
-h2{text-align:center;font-size:clamp(31px,4.5vw,46px);line-height:1.15;letter-spacing:-.8px;margin:10px auto 16px;max-width:820px}
+html[lang=ur] .kicker{letter-spacing:0}
+h2{text-align:center;font-size:clamp(31px,4.5vw,46px);line-height:1.2;margin:10px auto 16px;max-width:840px}
+h2 span{color:var(--red)}
 .sub{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 44px;font-size:17px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-6px);border-color:#ffc2c6;box-shadow:0 22px 45px rgba(20,20,30,.09)}
-.icon{width:54px;height:54px;border-radius:16px;background:#fff0f1;color:var(--red);display:grid;place-items:center;font-size:26px;margin-bottom:18px}
-.card h3{font-size:21px;line-height:1.3;margin-bottom:10px}.card p,.card li{color:var(--muted)}
-.card ul{margin:16px 0 0 19px}.price{font-size:34px;font-weight:950;letter-spacing:-.8px;margin:22px 0 2px}.old{font-size:16px;color:#9a9da6;text-decoration:line-through;font-weight:600}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-7px);border-color:#ffc2c6;box-shadow:0 24px 48px rgba(20,20,30,.11)}
+.card .pic{overflow:hidden}.card .pic img{width:100%;height:185px;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic img{transform:scale(1.08)}
+.card-body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.icon{width:50px;height:50px;border-radius:15px;background:#fff0f1;color:var(--red);display:grid;place-items:center;font-size:24px;margin:-51px 0 14px;position:relative;border:3px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.card h3{font-size:21px;line-height:1.35;margin-bottom:10px}.card p,.card li{color:var(--muted)}
+.card ul{margin:16px 0 0;padding-inline-start:19px}
+.price{font-size:34px;font-weight:950;margin:20px 0 2px}.old{font-size:16px;color:#9a9da6;text-decoration:line-through;font-weight:600}
 .note{background:#fff5f5;border:1px solid #ffd7da;color:#8f1119;border-radius:12px;padding:11px 13px;font-size:13.5px;margin-top:14px}
 .card .btn{margin-top:auto;align-self:flex-start}.card .spacer{height:22px}
 .badge{align-self:flex-start;background:var(--red);color:#fff;font-size:12px;font-weight:900;border-radius:999px;padding:5px 11px;margin-bottom:14px}
 .compare{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
-table{width:100%;border-collapse:collapse;min-width:680px}th,td{padding:18px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--dark);color:#fff}td:first-child{font-weight:750}.yes{color:var(--green);font-weight:900}.no{color:#a0a3ab}
+table{width:100%;border-collapse:collapse;min-width:680px}th,td{padding:18px;text-align:start;border-bottom:1px solid var(--line)}th{background:var(--dark);color:#fff}td:first-child{font-weight:750}.yes{color:var(--green);font-weight:900}.no{color:#a0a3ab}
 .work{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.project{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;transition:transform .25s,box-shadow .25s}.project:hover{transform:translateY(-6px);box-shadow:0 22px 45px rgba(20,20,30,.1)}
-.thumb{height:190px;display:grid;place-items:center;color:#fff;font-size:30px;font-weight:950;text-align:center;padding:24px}
+.project{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;transition:transform .3s,box-shadow .3s}.project:hover{transform:translateY(-7px);box-shadow:0 24px 48px rgba(20,20,30,.12)}
+.thumb{height:190px;display:grid;place-items:center;color:#fff;font-size:29px;font-weight:950;text-align:center;padding:24px;position:relative;overflow:hidden}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.project:hover .thumb img{transform:scale(1.08)}
+.thumb b{position:relative;background:rgba(0,0,0,.55);padding:8px 18px;border-radius:999px;backdrop-filter:blur(4px)}
 .t1{background:linear-gradient(135deg,#7a0c12,#e50914)}.t2{background:linear-gradient(135deg,#123a7a,#1d6fe0)}.t3{background:linear-gradient(135deg,#111,#3a3a46)}
-.project div:last-child{padding:24px}.project p{color:var(--muted);margin:8px 0 16px}.project a{color:var(--red);font-weight:850}
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.why article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}.why b{font-size:38px;color:var(--red);display:block}.why p{color:var(--muted)}
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
-.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 24px 24px}.step:before{counter-increment:step;content:counter(step);position:absolute;top:-17px;left:22px;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:950}
+.project .pbody{padding:24px}.project p{color:var(--muted);margin:8px 0 16px}.project a{color:var(--red);font-weight:850}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.why article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .3s,box-shadow .3s}.why article:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(20,20,30,.09)}.why b{font-size:38px;color:var(--red);display:block}.why p{color:var(--muted)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step;margin-top:18px}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 24px 24px;transition:transform .3s,box-shadow .3s}.step:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(20,20,30,.09)}
+.step:before{counter-increment:step;content:counter(step);position:absolute;top:-17px;inset-inline-start:22px;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:950;box-shadow:0 8px 20px rgba(229,9,20,.35)}
 .step p{color:var(--muted);margin-top:8px}
-.faq{max-width:860px;margin:auto;display:grid;gap:13px}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}summary{cursor:pointer;font-weight:850;font-size:17px}details p{color:var(--muted);margin-top:11px}
-.order{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;background:var(--dark);color:#fff;border-radius:28px;padding:48px}
-.order h2{text-align:left;margin-left:0}.order p{color:#cfcfd6}.contact-line{margin-top:22px;font-size:18px}.contact-line b{color:#fff}
+.faq{max-width:860px;margin:auto;display:grid;gap:13px}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;transition:border-color .3s}details[open]{border-color:#ffc2c6}summary{cursor:pointer;font-weight:850;font-size:17px}details p{color:var(--muted);margin-top:11px}
+.order{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;background:radial-gradient(700px 400px at 90% 0,rgba(229,9,20,.35),transparent 60%),var(--dark);color:#fff;border-radius:28px;padding:48px;overflow:hidden}
+.order h2{text-align:start;margin-inline:0}.order p{color:#cfcfd6}.contact-line{margin-top:22px;font-size:18px}.contact-line b{color:#fff}
+.order img{border-radius:18px;width:100%;height:210px;object-fit:cover;margin-top:26px;border:1px solid rgba(255,255,255,.16)}
 form{display:grid;gap:13px}input,select,textarea{width:100%;border:1px solid #34343f;background:#14141b;color:#fff;border-radius:13px;padding:15px;font:inherit}input:focus,select:focus,textarea:focus{outline:2px solid var(--red);border-color:transparent}
 footer{background:#08080b;color:#b9bbc4;padding:54px 0 96px}.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px}footer h4{color:#fff;margin-bottom:14px}footer a{display:block;margin:8px 0}footer a:hover{color:#fff}
 .sticky-cta{display:none}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}.reveal.show{opacity:1;transform:none}
-@media(max-width:980px){.hero-grid,.order{grid-template-columns:1fr}.grid,.work{grid-template-columns:repeat(2,1fr)}.why,.process{grid-template-columns:repeat(2,1fr)}.menu{display:none;position:absolute;top:72px;left:4%;right:4%;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;flex-direction:column;box-shadow:0 25px 50px rgba(0,0,0,.12)}.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}}
-@media(max-width:620px){.topbar{display:none}section{padding:62px 0}.hero{padding:62px 0}.grid,.work,.why,.process,.foot{grid-template-columns:1fr}.order{padding:30px 22px}.hero-cta .btn{flex:1}.sticky-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}.sticky-cta a{flex:1;text-align:center;padding:15px;border-radius:999px;font-weight:900;color:#fff;background:var(--green);box-shadow:0 14px 35px rgba(0,0,0,.25)}.sticky-cta a:first-child{background:var(--red)}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.show{opacity:1;transform:none}
+.grid>.reveal:nth-child(3n+2),.work>.reveal:nth-child(2),.why>.reveal:nth-child(2),.process>.reveal:nth-child(2){transition-delay:.1s}
+.grid>.reveal:nth-child(3n),.work>.reveal:nth-child(3),.why>.reveal:nth-child(3),.process>.reveal:nth-child(3){transition-delay:.2s}
+.why>.reveal:nth-child(4),.process>.reveal:nth-child(4){transition-delay:.3s}
+@media(max-width:980px){.hero-grid,.order{grid-template-columns:1fr}.grid,.work{grid-template-columns:repeat(2,1fr)}.why,.process{grid-template-columns:repeat(2,1fr)}.menu{display:none;position:absolute;top:72px;inset-inline:4%;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;flex-direction:column;box-shadow:0 25px 50px rgba(0,0,0,.12);z-index:60}.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}}
+@media(max-width:620px){.topbar{display:none}section{padding:62px 0}.hero{padding:58px 0}.grid,.work,.why,.process,.foot{grid-template-columns:1fr}.order{padding:30px 22px}.hero-cta .btn{flex:1}.chip.c1{inset-inline-start:10px}.chip.c2{inset-inline-end:10px}.sticky-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}.sticky-cta a{flex:1;text-align:center;padding:15px;border-radius:999px;font-weight:900;color:#fff;background:var(--green);box-shadow:0 14px 35px rgba(0,0,0,.25)}.sticky-cta a:first-child{background:var(--red)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><span><b>Limited offer:</b> Website packages par discounted prices</span><span>WhatsApp: 0370 3842554 · Lahore, Pakistan</span></div></div>
+<div class="topbar"><div class="wrap"><span data-en="Discounted prices on website packages — limited offer" data-ur="ویب سائٹ پیکیجز پر رعایت والی قیمتیں — محدود پیشکش">Discounted prices on website packages — limited offer</span><span>WhatsApp: 0370 3842554 · Lahore, Pakistan</span></div></div>
 <header><div class="wrap nav">
-<a class="logo" href="#"><strong><span>K</span>HANOLOGY</strong><small>DIGITAL PRODUCTS &amp; SERVICES</small></a>
-<nav class="menu" id="menu"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Work</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
-<a class="btn green" href="https://wa.me/923703842554">WhatsApp Order</a>
+<a class="logo" href="#" aria-label="Khanology home"><strong><span>K</span>HANOLOGY</strong><small>DIGITAL PRODUCTS &amp; SERVICES</small></a>
+<nav class="menu" id="menu" aria-label="Main">
+<a href="#services" data-en="Services" data-ur="خدمات">Services</a>
+<a href="#pricing" data-en="Pricing" data-ur="قیمتیں">Pricing</a>
+<a href="#work" data-en="Work" data-ur="ہمارا کام">Work</a>
+<a href="#process" data-en="Process" data-ur="طریقہ کار">Process</a>
+<a href="#faq" data-en="FAQ" data-ur="سوالات">FAQ</a>
+</nav>
+<div class="nav-actions">
+<div class="lang-toggle" role="group" aria-label="Language / زبان">
+<button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+<button type="button" id="btn-ur" onclick="setLang('ur')">اردو</button>
+</div>
+<a class="btn green" href="https://wa.me/923703842554" data-en="WhatsApp Order" data-ur="واٹس ایپ آرڈر">WhatsApp Order</a>
 <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+</div>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap hero-grid">
-<div>
-<span class="eyebrow">Pakistani small businesses ke liye digital growth</span>
-<h1>Business barhana hai?<br><span>Hum hain na!</span></h1>
-<p class="lead">Professional website, digital business card, UGC video ads aur social media marketing — sab kuch ek hi jagah, clear prices ke saath aur bina agency wali mehngi fees ke.</p>
-<div class="hero-cta"><a class="btn" href="#pricing">Prices Dekhein</a><a class="btn ghost" href="https://wa.me/c/923703842554">WhatsApp Catalog</a></div>
-<div class="trust"><span><b>Rs 1,199</b>se shuruaat</span><span><b>1–2 din</b>website delivery</span><span><b>6</b>digital services</span><span><b>100%</b>WhatsApp support</span></div>
+<div class="hero-copy">
+<span class="eyebrow" data-en="Digital growth for Pakistani small businesses" data-ur="پاکستانی چھوٹے کاروباروں کے لیے ڈیجیٹل ترقی">Digital growth for Pakistani small businesses</span>
+<h1><span data-en="Want to grow your business?" data-ur="کاروبار بڑھانا ہے؟" style="background:none;-webkit-text-fill-color:currentColor;color:#fff;animation:none">Want to grow your business?</span><br><span data-en="We are here for you!" data-ur="ہم ہیں نا!">We are here for you!</span></h1>
+<p class="lead" data-en="Professional websites, digital business cards, UGC video ads and social media marketing — everything in one place, with clear prices and without expensive agency fees." data-ur="پروفیشنل ویب سائٹ، ڈیجیٹل بزنس کارڈ، یو جی سی ویڈیو اشتہارات اور سوشل میڈیا مارکیٹنگ — سب کچھ ایک ہی جگہ، واضح قیمتوں کے ساتھ اور مہنگی ایجنسی فیس کے بغیر۔">Professional websites, digital business cards, UGC video ads and social media marketing — everything in one place, with clear prices and without expensive agency fees.</p>
+<div class="hero-cta"><a class="btn" href="#pricing" data-en="See Prices" data-ur="قیمتیں دیکھیں">See Prices</a><a class="btn ghost" href="https://wa.me/c/923703842554" data-en="WhatsApp Catalog" data-ur="واٹس ایپ کیٹلاگ">WhatsApp Catalog</a></div>
+<div class="trust">
+<span><b>Rs 1,199</b><i data-en="starting price" data-ur="سے شروعات" style="font-style:normal">starting price</i></span>
+<span><b>1–2</b><i data-en="days website delivery" data-ur="دن میں ویب سائٹ ڈیلیوری" style="font-style:normal">days website delivery</i></span>
+<span><b>6</b><i data-en="digital services" data-ur="ڈیجیٹل خدمات" style="font-style:normal">digital services</i></span>
+<span><b>WhatsApp</b><i data-en="direct support" data-ur="پر براہِ راست سپورٹ" style="font-style:normal">direct support</i></span>
 </div>
-<div class="phone" aria-hidden="true"><div class="screen">
-<div class="mini"><span>K</span>HANOLOGY</div><p style="color:#5f6470;margin-top:6px">Digital Products &amp; Services</p>
-<div class="mock-card"><b>Single-Page Website</b><span class="mock-price">Rs 3,999</span><div class="bar"><i style="width:88%"></i></div></div>
-<div class="mock-card"><b>Digital Business Card</b><span class="mock-price">Rs 1,199</span><div class="bar"><i style="width:72%"></i></div></div>
-<div class="mock-card"><b>UGC Video Ad</b><span class="mock-price">Rs 1,199</span><div class="bar"><i style="width:79%"></i></div></div>
-<a class="btn green" style="width:100%;margin-top:18px" href="https://wa.me/923703842554">Order on WhatsApp</a>
-</div></div>
+</div>
+<div class="hero-media">
+<img src="images/hero.webp" width="1200" height="800" alt="Pakistani business owner smiling while checking his phone in his shop" fetchpriority="high">
+<div class="chip c1"><span data-en="Single-Page Website" data-ur="سنگل پیج ویب سائٹ">Single-Page Website</span><b>Rs 3,999</b></div>
+<div class="chip c2"><span data-en="Digital Business Card" data-ur="ڈیجیٹل بزنس کارڈ">Digital Business Card</span><b>Rs 1,199</b></div>
+</div>
 </div></section>
 
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
 <section id="services"><div class="wrap">
-<p class="kicker">What we do</p><h2>Har service, ek clear maqsad: <span>zyada customer</span></h2>
-<p class="sub">Bari agencies lakhon leti hain. Khanology chhote businesses ko wahi professional online presence deta hai jo asal mein kaam aati hai — fast, simple aur budget mein.</p>
+<p class="kicker" data-en="What we do" data-ur="ہم کیا کرتے ہیں">What we do</p>
+<h2><span data-en="Every service, one clear goal:" data-ur="ہر خدمت، ایک واضح مقصد:" style="color:inherit">Every service, one clear goal:</span> <span data-en="more customers" data-ur="زیادہ گاہک">more customers</span></h2>
+<p class="sub" data-en="Big agencies charge lakhs. Khanology gives small businesses the professional online presence that actually works — fast, simple and within budget." data-ur="بڑی ایجنسیاں لاکھوں لیتی ہیں۔ خانالوجی چھوٹے کاروباروں کو وہی پروفیشنل آن لائن موجودگی دیتا ہے جو اصل میں کام آتی ہے — تیز، آسان اور بجٹ میں۔">Big agencies charge lakhs. Khanology gives small businesses the professional online presence that actually works — fast, simple and within budget.</p>
 <div class="grid">
-<article class="card reveal"><div class="icon">◈</div><h3>Single-Page Websites</h3><p>Apki dukaan ya service ki professional online pehchan, jo mobile par fast khule aur customer ko seedha WhatsApp tak laye.</p><ul><li>Mobile responsive design</li><li>WhatsApp order buttons</li><li>1–2 din delivery</li></ul><div class="spacer"></div><a class="btn" href="#pricing">Packages Dekhein</a></article>
-<article class="card reveal"><div class="icon">▣</div><h3>Digital Business Cards</h3><p>Paper card khatam. Ek clickable card jo WhatsApp, email aur QR code se kahin bhi share ho jaye.</p><ul><li>Photos, videos aur logo</li><li>Kabhi bhi update</li><li>QR code sharing</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Digital%20Business%20Card%20chahiye">Order Karein</a></article>
-<article class="card reveal"><div class="icon">▶</div><h3>UGC Video Ads</h3><p>Instagram, TikTok aur Facebook ke liye aisi short video ads jo scroll rokein aur product bechein.</p><ul><li>60 second se kam, Full HD</li><li>Kisi bhi language mein voiceover</li><li>Custom character option</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20UGC%20Video%20Ad%20chahiye">Order Karein</a></article>
-<article class="card reveal"><div class="icon">✉</div><h3>Khanetic Bulk SMS Sender</h3><p>Apne PC se Android phone ke SIM ke through customers ko bulk SMS bhejein, bina mehngi services ke.</p><ul><li>Excel import aur name tags</li><li>Multi-device rotation</li><li>1,000 free software credits</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Khanetic%20Bulk%20SMS%20Sender%20chahiye">Order Karein</a></article>
-<article class="card reveal"><div class="icon">◎</div><h3>Social Media Marketing</h3><p>Page hai lekin growth nahi? Content, posting aur ads ki mukammal strategy hum sambhalte hain.</p><ul><li>Page management</li><li>Short-form content strategy</li><li>Organic growth + paid ads</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Social%20Media%20Marketing%20ki%20details%20chahiye">Details Lein</a></article>
-<article class="card reveal"><div class="icon">✦</div><h3>Complete Online Setup</h3><p>Website, digital card, social pages aur ads — naye business ke liye pura online setup ek saath.</p><ul><li>Ek hi jagah sab services</li><li>Consistent branding</li><li>WhatsApp par support</li></ul><div class="spacer"></div><a class="btn green" href="https://wa.me/923703842554?text=Mujhe%20complete%20online%20setup%20chahiye">Baat Karein</a></article>
+<article class="card reveal"><div class="pic"><img src="images/website.webp" width="900" height="600" loading="lazy" alt="Website design on laptop and mobile phone"></div><div class="card-body"><div class="icon">◈</div>
+<h3 data-en="Single-Page Websites" data-ur="سنگل پیج ویب سائٹس">Single-Page Websites</h3>
+<p data-en="A professional online identity for your shop or service that loads fast on mobile and brings customers straight to WhatsApp." data-ur="آپ کی دکان یا خدمت کی پروفیشنل آن لائن پہچان، جو موبائل پر تیز کھلے اور گاہک کو سیدھا واٹس ایپ تک لائے۔">A professional online identity for your shop or service that loads fast on mobile and brings customers straight to WhatsApp.</p>
+<ul><li data-en="Mobile responsive design" data-ur="موبائل ریسپانسیو ڈیزائن">Mobile responsive design</li><li data-en="WhatsApp order buttons" data-ur="واٹس ایپ آرڈر بٹن">WhatsApp order buttons</li><li data-en="Delivery in 1–2 days" data-ur="1 سے 2 دن میں ڈیلیوری">Delivery in 1–2 days</li></ul>
+<div class="spacer"></div><a class="btn" href="#pricing" data-en="See Packages" data-ur="پیکیجز دیکھیں">See Packages</a></div></article>
+
+<article class="card reveal"><div class="pic"><img src="images/hero.webp" width="1200" height="800" loading="lazy" alt="Business owner sharing contact details from his phone" style="object-position:75% 30%"></div><div class="card-body"><div class="icon">▣</div>
+<h3 data-en="Digital Business Cards" data-ur="ڈیجیٹل بزنس کارڈز">Digital Business Cards</h3>
+<p data-en="No more paper cards. One clickable card you can share anywhere on WhatsApp, email or QR code." data-ur="کاغذی کارڈ ختم۔ ایک کلک ایبل کارڈ جو واٹس ایپ، ای میل اور کیو آر کوڈ سے کہیں بھی شیئر ہو جائے۔">No more paper cards. One clickable card you can share anywhere on WhatsApp, email or QR code.</p>
+<ul><li data-en="Photos, videos and logo" data-ur="تصاویر، ویڈیوز اور لوگو">Photos, videos and logo</li><li data-en="Update anytime (ask on WhatsApp for terms)" data-ur="کسی بھی وقت اپڈیٹ (شرائط واٹس ایپ پر پوچھیں)">Update anytime (ask on WhatsApp for terms)</li><li data-en="QR code sharing" data-ur="کیو آر کوڈ شیئرنگ">QR code sharing</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Digital%20Business%20Card%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="pic"><img src="images/ugc.webp" width="900" height="600" loading="lazy" alt="Creator filming a UGC product video ad with a phone and ring light"></div><div class="card-body"><div class="icon">▶</div>
+<h3 data-en="UGC Video Ads" data-ur="یو جی سی ویڈیو اشتہارات">UGC Video Ads</h3>
+<p data-en="Short video ads for Instagram, TikTok and Facebook that stop the scroll and help sell your product." data-ur="انسٹاگرام، ٹک ٹاک اور فیس بک کے لیے ایسی مختصر ویڈیو اشتہارات جو اسکرول روکیں اور پروڈکٹ بیچنے میں مدد دیں۔">Short video ads for Instagram, TikTok and Facebook that stop the scroll and help sell your product.</p>
+<ul><li data-en="Under 60 seconds, Full HD" data-ur="60 سیکنڈ سے کم، فل ایچ ڈی">Under 60 seconds, Full HD</li><li data-en="Voiceover option available" data-ur="وائس اوور کا آپشن دستیاب">Voiceover option available</li><li data-en="Custom character option" data-ur="کسٹم کردار کا آپشن">Custom character option</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20UGC%20Video%20Ad%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="pic"><img src="images/marketing.webp" width="900" height="600" loading="lazy" alt="Laptop with message bubbles for bulk SMS campaigns" style="object-position:70% 40%"></div><div class="card-body"><div class="icon">✉</div>
+<h3>Khanetic Bulk SMS Sender</h3>
+<p data-en="Send bulk SMS to customers from your PC through your Android phone's SIM, without expensive services." data-ur="اپنے پی سی سے اینڈرائیڈ فون کی سم کے ذریعے گاہکوں کو بلک ایس ایم ایس بھیجیں، مہنگی سروسز کے بغیر۔">Send bulk SMS to customers from your PC through your Android phone's SIM, without expensive services.</p>
+<ul><li data-en="Excel import and name tags" data-ur="ایکسل امپورٹ اور نام ٹیگز">Excel import and name tags</li><li data-en="Multi-device rotation" data-ur="ملٹی ڈیوائس روٹیشن">Multi-device rotation</li><li data-en="1,000 free software credits" data-ur="1,000 مفت سافٹ ویئر کریڈٹس">1,000 free software credits</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Khanetic%20Bulk%20SMS%20Sender%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="pic"><img src="images/marketing.webp" width="900" height="600" loading="lazy" alt="Social media marketing analytics on a laptop" style="object-position:30% 50%"></div><div class="card-body"><div class="icon">◎</div>
+<h3 data-en="Social Media Marketing" data-ur="سوشل میڈیا مارکیٹنگ">Social Media Marketing</h3>
+<p data-en="Have a page but no growth? We handle content, posting and ads strategy for you." data-ur="پیج ہے لیکن گروتھ نہیں؟ کانٹینٹ، پوسٹنگ اور اشتہارات کی مکمل حکمتِ عملی ہم سنبھالتے ہیں۔">Have a page but no growth? We handle content, posting and ads strategy for you.</p>
+<ul><li data-en="Page management" data-ur="پیج مینجمنٹ">Page management</li><li data-en="Short-form content strategy" data-ur="شارٹ فارم کانٹینٹ حکمتِ عملی">Short-form content strategy</li><li data-en="Organic growth + paid ads" data-ur="آرگینک گروتھ + پیڈ اشتہارات">Organic growth + paid ads</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Social%20Media%20Marketing%20ki%20details%20chahiye" data-en="Get Details" data-ur="تفصیل لیں">Get Details</a></div></article>
+
+<article class="card reveal"><div class="pic"><img src="images/website.webp" width="900" height="600" loading="lazy" alt="Complete online setup with website and mobile" style="object-position:20% 60%"></div><div class="card-body"><div class="icon">✦</div>
+<h3 data-en="Complete Online Setup" data-ur="مکمل آن لائن سیٹ اپ">Complete Online Setup</h3>
+<p data-en="Website, digital card, social pages and ads — a complete online setup for a new business, all together." data-ur="ویب سائٹ، ڈیجیٹل کارڈ، سوشل پیجز اور اشتہارات — نئے کاروبار کے لیے پورا آن لائن سیٹ اپ ایک ساتھ۔">Website, digital card, social pages and ads — a complete online setup for a new business, all together.</p>
+<ul><li data-en="All services in one place" data-ur="تمام خدمات ایک ہی جگہ">All services in one place</li><li data-en="Consistent branding" data-ur="یکساں برانڈنگ">Consistent branding</li><li data-en="Support on WhatsApp" data-ur="واٹس ایپ پر سپورٹ">Support on WhatsApp</li></ul>
+<div class="spacer"></div><a class="btn green" href="https://wa.me/923703842554?text=Mujhe%20complete%20online%20setup%20chahiye" data-en="Talk to Us" data-ur="بات کریں">Talk to Us</a></div></article>
 </div></div></section>
 
 <section class="soft" id="pricing"><div class="wrap">
-<p class="kicker">Transparent pricing</p><h2>Clear prices, <span>koi hidden charges nahi</span></h2>
-<p class="sub">Jo price yahan hai, wahi order par hai. Har package mein kya shamil hai aur kya nahi, pehle din se saaf.</p>
+<p class="kicker" data-en="Transparent pricing" data-ur="شفاف قیمتیں">Transparent pricing</p>
+<h2><span data-en="Clear prices," data-ur="واضح قیمتیں،" style="color:inherit">Clear prices,</span> <span data-en="no hidden charges" data-ur="کوئی چھپے چارجز نہیں">no hidden charges</span></h2>
+<p class="sub" data-en="The price you see here is the price at order. What is included and what is not is clear from day one." data-ur="جو قیمت یہاں ہے، وہی آرڈر پر ہے۔ ہر پیکیج میں کیا شامل ہے اور کیا نہیں، پہلے دن سے واضح ہے۔">The price you see here is the price at order. What is included and what is not is clear from day one.</p>
 <div class="grid">
-<article class="card reveal"><span class="badge">Sab se zyada bikne wala</span><h3>Budget Website</h3><p>Single-page, mobile responsive live website.</p><div class="price">Rs 3,999 <span class="old">Rs 9,999</span></div><ul><li>Delivery 1–2 din</li><li>Pehle saal 1 free update</li><li>Extra updates Rs 700–1,000</li><li>Annual charges Rs 2,000/year</li></ul><p class="note">Custom domain/hosting shamil nahi hai. Domain/hosting package ki details WhatsApp par milegi.</p><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Budget%20Website%20Rs%203999%20chahiye">Order Karein</a></article>
-<article class="card reveal"><h3>Domain + Hosting Website</h3><p>Apne naam ki website, pehle saal domain aur hosting ke saath.</p><div class="price">Rs 7,999 <span class="old">Rs 14,999</span></div><ul><li>Custom domain + hosting (1 saal)</li><li>SSL secure</li><li>Delivery 1–2 din</li><li>Pehle saal 1 free update</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Domain%20Hosting%20Website%20Rs%207999%20chahiye">Order Karein</a></article>
-<article class="card reveal"><h3>Digital Business Card</h3><p>Clickable card jo har jagah share ho.</p><div class="price">Rs 1,199 <span class="old">Rs 2,999</span></div><ul><li>WhatsApp / Email / QR</li><li>Photos, videos, logo</li><li>Update kabhi bhi</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Digital%20Business%20Card%20Rs%201199%20chahiye">Order Karein</a></article>
-<article class="card reveal"><h3>UGC Video Ad</h3><p>Ek professional short video ad.</p><div class="price">Rs 1,199 <span class="old">Rs 2,499</span></div><ul><li>60 second se kam</li><li>Full HD quality</li><li>Voiceover included option</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20UGC%20Video%20Ad%20Rs%201199%20chahiye">Order Karein</a></article>
-<article class="card reveal"><h3>Khanetic Bulk SMS Sender</h3><p>PC-to-Android bulk SMS software.</p><div class="price">Rs 4,999 <span class="old">Rs 9,999</span></div><ul><li>Excel import, name tags</li><li>Multi-device rotation</li><li>1,000 free software credits</li><li>WhatsApp support</li></ul><div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Khanetic%20Bulk%20SMS%20Sender%20Rs%204999%20chahiye">Order Karein</a></article>
-<article class="card reveal"><h3>Social Media Marketing</h3><p>Apke goals ke hisaab se custom package.</p><div class="price">Custom</div><ul><li>Content + posting</li><li>Page optimization</li><li>Paid ads management</li></ul><div class="spacer"></div><a class="btn green" href="https://wa.me/923703842554?text=Mujhe%20Social%20Media%20Marketing%20ka%20package%20chahiye">Quote Lein</a></article>
+<article class="card reveal"><div class="card-body"><span class="badge" data-en="Budget-friendly choice" data-ur="بجٹ کے لیے بہترین انتخاب">Budget-friendly choice</span>
+<h3 data-en="Budget Website" data-ur="بجٹ ویب سائٹ">Budget Website</h3>
+<p data-en="Single-page, mobile responsive live website." data-ur="سنگل پیج، موبائل ریسپانسیو لائیو ویب سائٹ۔">Single-page, mobile responsive live website.</p>
+<div class="price">Rs 3,999 <span class="old">Rs 9,999</span></div>
+<ul><li data-en="Delivery in 1–2 days" data-ur="1 سے 2 دن میں ڈیلیوری">Delivery in 1–2 days</li><li data-en="1 free update in the first year" data-ur="پہلے سال 1 مفت اپڈیٹ">1 free update in the first year</li><li data-en="Extra updates Rs 700–1,000" data-ur="اضافی اپڈیٹس 700 تا 1,000 روپے">Extra updates Rs 700–1,000</li><li data-en="Annual charges Rs 2,000/year" data-ur="سالانہ چارجز 2,000 روپے فی سال">Annual charges Rs 2,000/year</li></ul>
+<p class="note" data-en="Custom domain/hosting is NOT included. Details of the domain/hosting package are available on WhatsApp." data-ur="کسٹم ڈومین/ہوسٹنگ شامل نہیں ہے۔ ڈومین/ہوسٹنگ پیکیج کی تفصیل واٹس ایپ پر ملے گی۔">Custom domain/hosting is NOT included. Details of the domain/hosting package are available on WhatsApp.</p>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Budget%20Website%20Rs%203999%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="card-body">
+<h3 data-en="Domain + Hosting Website" data-ur="ڈومین + ہوسٹنگ ویب سائٹ">Domain + Hosting Website</h3>
+<p data-en="A website in your own name, with domain and hosting for the first year." data-ur="اپنے نام کی ویب سائٹ، پہلے سال ڈومین اور ہوسٹنگ کے ساتھ۔">A website in your own name, with domain and hosting for the first year.</p>
+<div class="price">Rs 7,999 <span class="old">Rs 14,999</span></div>
+<ul><li data-en="Custom domain + hosting (1 year)" data-ur="کسٹم ڈومین + ہوسٹنگ (1 سال)">Custom domain + hosting (1 year)</li><li data-en="SSL secure" data-ur="ایس ایس ایل سیکیور">SSL secure</li><li data-en="Delivery in 1–2 days" data-ur="1 سے 2 دن میں ڈیلیوری">Delivery in 1–2 days</li><li data-en="1 free update in the first year" data-ur="پہلے سال 1 مفت اپڈیٹ">1 free update in the first year</li><li data-en="Extra updates Rs 800–1,200" data-ur="اضافی اپڈیٹس 800 تا 1,200 روپے">Extra updates Rs 800–1,200</li><li data-en="Second-year renewal at market rates (from Rs 5,000)" data-ur="دوسرے سال کی تجدید مارکیٹ ریٹ سے (5,000 روپے سے شروع)">Second-year renewal at market rates (from Rs 5,000)</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Domain%20Hosting%20Website%20Rs%207999%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="card-body">
+<h3 data-en="Digital Business Card" data-ur="ڈیجیٹل بزنس کارڈ">Digital Business Card</h3>
+<p data-en="A clickable card you can share everywhere." data-ur="کلک ایبل کارڈ جو ہر جگہ شیئر ہو۔">A clickable card you can share everywhere.</p>
+<div class="price">Rs 1,199 <span class="old">Rs 2,999</span></div>
+<ul><li>WhatsApp / Email / QR</li><li data-en="Photos, videos, logo" data-ur="تصاویر، ویڈیوز، لوگو">Photos, videos, logo</li><li data-en="Update anytime (ask on WhatsApp for terms)" data-ur="کسی بھی وقت اپڈیٹ (شرائط واٹس ایپ پر پوچھیں)">Update anytime (ask on WhatsApp for terms)</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Digital%20Business%20Card%20Rs%201199%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="card-body">
+<h3 data-en="UGC Video Ad" data-ur="یو جی سی ویڈیو اشتہار">UGC Video Ad</h3>
+<p data-en="One professional short video ad." data-ur="ایک پروفیشنل مختصر ویڈیو اشتہار۔">One professional short video ad.</p>
+<div class="price">Rs 1,199 <span class="old">Rs 2,499</span></div>
+<ul><li data-en="Under 60 seconds" data-ur="60 سیکنڈ سے کم">Under 60 seconds</li><li data-en="Full HD quality" data-ur="فل ایچ ڈی کوالٹی">Full HD quality</li><li data-en="Voiceover option available" data-ur="وائس اوور کا آپشن دستیاب">Voiceover option available</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20UGC%20Video%20Ad%20Rs%201199%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="card-body">
+<h3>Khanetic Bulk SMS Sender</h3>
+<p data-en="PC-to-Android bulk SMS software." data-ur="پی سی سے اینڈرائیڈ بلک ایس ایم ایس سافٹ ویئر۔">PC-to-Android bulk SMS software.</p>
+<div class="price">Rs 4,999 <span class="old">Rs 9,999</span></div>
+<ul><li data-en="Excel import, name tags" data-ur="ایکسل امپورٹ، نام ٹیگز">Excel import, name tags</li><li data-en="Multi-device rotation" data-ur="ملٹی ڈیوائس روٹیشن">Multi-device rotation</li><li data-en="1,000 free software credits" data-ur="1,000 مفت سافٹ ویئر کریڈٹس">1,000 free software credits</li><li data-en="WhatsApp support" data-ur="واٹس ایپ سپورٹ">WhatsApp support</li></ul>
+<div class="spacer"></div><a class="btn" href="https://wa.me/923703842554?text=Mujhe%20Khanetic%20Bulk%20SMS%20Sender%20Rs%204999%20chahiye" data-en="Order Now" data-ur="آرڈر کریں">Order Now</a></div></article>
+
+<article class="card reveal"><div class="card-body">
+<h3 data-en="Social Media Marketing" data-ur="سوشل میڈیا مارکیٹنگ">Social Media Marketing</h3>
+<p data-en="A custom package based on your goals." data-ur="آپ کے مقاصد کے حساب سے کسٹم پیکیج۔">A custom package based on your goals.</p>
+<div class="price" data-en="Custom" data-ur="کسٹم">Custom</div>
+<ul><li data-en="Content + posting" data-ur="کانٹینٹ + پوسٹنگ">Content + posting</li><li data-en="Page optimization" data-ur="پیج آپٹیمائزیشن">Page optimization</li><li data-en="Paid ads management" data-ur="پیڈ اشتہارات مینجمنٹ">Paid ads management</li></ul>
+<div class="spacer"></div><a class="btn green" href="https://wa.me/923703842554?text=Mujhe%20Social%20Media%20Marketing%20ka%20package%20chahiye" data-en="Get a Quote" data-ur="قیمت معلوم کریں">Get a Quote</a></div></article>
 </div>
 
 <div style="height:46px"></div>
 <div class="compare reveal"><table>
-<tr><th>Website package comparison</th><th>Budget Rs 3,999</th><th>Domain + Hosting Rs 7,999</th></tr>
-<tr><td>Single-page responsive website</td><td class="yes">✓ Included</td><td class="yes">✓ Included</td></tr>
-<tr><td>Custom domain (1 saal)</td><td class="no">— Not included</td><td class="yes">✓ Included</td></tr>
-<tr><td>Hosting + SSL (1 saal)</td><td class="no">— Not included</td><td class="yes">✓ Included</td></tr>
-<tr><td>Delivery</td><td>1–2 din</td><td>1–2 din</td></tr>
-<tr><td>Free update (pehla saal)</td><td>1</td><td>1</td></tr>
+<tr><th data-en="Website package comparison" data-ur="ویب سائٹ پیکیجز کا موازنہ">Website package comparison</th><th>Budget Rs 3,999</th><th>Domain + Hosting Rs 7,999</th></tr>
+<tr><td data-en="Single-page responsive website" data-ur="سنگل پیج ریسپانسیو ویب سائٹ">Single-page responsive website</td><td class="yes" data-en="✓ Included" data-ur="✓ شامل">✓ Included</td><td class="yes" data-en="✓ Included" data-ur="✓ شامل">✓ Included</td></tr>
+<tr><td data-en="Custom domain (1 year)" data-ur="کسٹم ڈومین (1 سال)">Custom domain (1 year)</td><td class="no" data-en="— Not included" data-ur="— شامل نہیں">— Not included</td><td class="yes" data-en="✓ Included" data-ur="✓ شامل">✓ Included</td></tr>
+<tr><td data-en="Hosting + SSL (1 year)" data-ur="ہوسٹنگ + ایس ایس ایل (1 سال)">Hosting + SSL (1 year)</td><td class="no" data-en="— Not included" data-ur="— شامل نہیں">— Not included</td><td class="yes" data-en="✓ Included" data-ur="✓ شامل">✓ Included</td></tr>
+<tr><td data-en="Delivery" data-ur="ڈیلیوری">Delivery</td><td data-en="1–2 days" data-ur="1 سے 2 دن">1–2 days</td><td data-en="1–2 days" data-ur="1 سے 2 دن">1–2 days</td></tr>
+<tr><td data-en="Free update (first year)" data-ur="مفت اپڈیٹ (پہلا سال)">Free update (first year)</td><td>1</td><td>1</td></tr>
 </table></div>
 </div></section>
 
 <section id="work"><div class="wrap">
-<p class="kicker">Selected work</p><h2>Hamara kaam <span>khud bolta hai</span></h2>
-<p class="sub">Live projects jo aap abhi khol kar dekh sakte hain.</p>
+<p class="kicker" data-en="Selected work" data-ur="منتخب کام">Selected work</p>
+<h2><span data-en="Our work" data-ur="ہمارا کام" style="color:inherit">Our work</span> <span data-en="speaks for itself" data-ur="خود بولتا ہے">speaks for itself</span></h2>
+<p class="sub" data-en="Live projects you can open and see right now." data-ur="لائیو پروجیکٹس جو آپ ابھی کھول کر دیکھ سکتے ہیں۔">Live projects you can open and see right now.</p>
 <div class="work">
-<article class="project reveal"><div class="thumb t1">Al Haseeb Tikka</div><div><h3>Restaurant Website</h3><p>Single-page business website with menu-focused layout and WhatsApp ordering.</p><a href="https://khanology1.github.io/AlHaseebTikka/" target="_blank" rel="noopener">Live dekhein →</a></div></article>
-<article class="project reveal"><div class="thumb t2">Students' Paradise Academy</div><div><h3>Academy Website</h3><p>Computer Science, Maths aur short courses ke liye institute website.</p><a href="https://khanology1.github.io/Studentsparadiseacademy/" target="_blank" rel="noopener">Live dekhein →</a></div></article>
-<article class="project reveal"><div class="thumb t3">KHANOLOGY</div><div><h3>Khanology Website</h3><p>Yehi website — fast, responsive aur SEO-ready, GitHub Pages par live.</p><a href="https://khanology1.github.io/Khanology-Website/">Live dekhein →</a></div></article>
+<article class="project reveal"><div class="thumb t1"><img src="images/hero.webp" width="1200" height="800" loading="lazy" alt="" style="object-position:30% 60%"><b>Al Haseeb Tikka</b></div><div class="pbody"><h3 data-en="Restaurant Website" data-ur="ریسٹورنٹ ویب سائٹ">Restaurant Website</h3><p data-en="Single-page business website with menu-focused layout and WhatsApp ordering." data-ur="مینیو پر مبنی لے آؤٹ اور واٹس ایپ آرڈرنگ کے ساتھ سنگل پیج کاروباری ویب سائٹ۔">Single-page business website with menu-focused layout and WhatsApp ordering.</p><a href="https://khanology1.github.io/AlHaseebTikka/" target="_blank" rel="noopener" data-en="View live →" data-ur="لائیو دیکھیں ←">View live →</a></div></article>
+<article class="project reveal"><div class="thumb t2"><img src="images/website.webp" width="900" height="600" loading="lazy" alt="" style="object-position:60% 40%"><b>Students' Paradise Academy</b></div><div class="pbody"><h3 data-en="Academy Website" data-ur="اکیڈمی ویب سائٹ">Academy Website</h3><p data-en="Institute website for Computer Science, Maths and short courses." data-ur="کمپیوٹر سائنس، ریاضی اور شارٹ کورسز کے لیے انسٹیٹیوٹ ویب سائٹ۔">Institute website for Computer Science, Maths and short courses.</p><a href="https://khanology1.github.io/Studentsparadiseacademy/" target="_blank" rel="noopener" data-en="View live →" data-ur="لائیو دیکھیں ←">View live →</a></div></article>
+<article class="project reveal"><div class="thumb t3"><img src="images/marketing.webp" width="900" height="600" loading="lazy" alt=""><b>KHANOLOGY</b></div><div class="pbody"><h3 data-en="Khanology Website" data-ur="خانالوجی ویب سائٹ">Khanology Website</h3><p data-en="This very website — fast, responsive, in English and Urdu, live on GitHub Pages." data-ur="یہی ویب سائٹ — تیز، ریسپانسیو، انگریزی اور اردو میں، گٹ ہب پیجز پر لائیو۔">This very website — fast, responsive, in English and Urdu, live on GitHub Pages.</p><a href="https://khanology1.github.io/Khanology-Website/" data-en="View live →" data-ur="لائیو دیکھیں ←">View live →</a></div></article>
 </div></div></section>
 
 <section class="soft"><div class="wrap">
-<p class="kicker">Why Khanology</p><h2>Agency wala kaam, <span>dukaan wali price</span></h2>
+<p class="kicker" data-en="Why Khanology" data-ur="خانالوجی کیوں">Why Khanology</p>
+<h2><span data-en="Agency-level work," data-ur="ایجنسی والا کام،" style="color:inherit">Agency-level work,</span> <span data-en="shop-friendly prices" data-ur="دکان والی قیمت">shop-friendly prices</span></h2>
 <div class="why">
-<article class="reveal"><b>01</b><h3>Clear pricing</h3><p>Har service ki price pehle se likhi hui. Koi surprise charges nahi.</p></article>
-<article class="reveal"><b>02</b><h3>Fast delivery</h3><p>Website 1–2 din mein live. Hafton intezaar nahi karna padta.</p></article>
-<article class="reveal"><b>03</b><h3>Mobile-first</h3><p>Har design pehle mobile par perfect, kyunke customer wahi se aata hai.</p></article>
-<article class="reveal"><b>04</b><h3>WhatsApp support</h3><p>Sawal ho ya update, seedha WhatsApp par baat karein.</p></article>
+<article class="reveal"><b>01</b><h3 data-en="Clear pricing" data-ur="واضح قیمتیں">Clear pricing</h3><p data-en="Every service price is written upfront. No surprise charges." data-ur="ہر خدمت کی قیمت پہلے سے لکھی ہوئی۔ کوئی اچانک چارجز نہیں۔">Every service price is written upfront. No surprise charges.</p></article>
+<article class="reveal"><b>02</b><h3 data-en="Fast delivery" data-ur="تیز ڈیلیوری">Fast delivery</h3><p data-en="Website live in 1–2 days. No waiting for weeks." data-ur="ویب سائٹ 1 سے 2 دن میں لائیو۔ ہفتوں انتظار نہیں کرنا پڑتا۔">Website live in 1–2 days. No waiting for weeks.</p></article>
+<article class="reveal"><b>03</b><h3 data-en="Mobile-first" data-ur="موبائل فرسٹ">Mobile-first</h3><p data-en="Every design is perfect on mobile first, because that is where customers come from." data-ur="ہر ڈیزائن پہلے موبائل پر بہترین، کیونکہ گاہک وہیں سے آتا ہے۔">Every design is perfect on mobile first, because that is where customers come from.</p></article>
+<article class="reveal"><b>04</b><h3 data-en="WhatsApp support" data-ur="واٹس ایپ سپورٹ">WhatsApp support</h3><p data-en="Question or update — talk to us directly on WhatsApp." data-ur="سوال ہو یا اپڈیٹ، سیدھا واٹس ایپ پر بات کریں۔">Question or update — talk to us directly on WhatsApp.</p></article>
 </div></div></section>
 
 <section id="process"><div class="wrap">
-<p class="kicker">How it works</p><h2>Sirf 4 steps mein <span>online ho jayein</span></h2>
+<p class="kicker" data-en="How it works" data-ur="طریقہ کار">How it works</p>
+<h2><span data-en="Go online in just" data-ur="صرف" style="color:inherit">Go online in just</span> <span data-en="4 steps" data-ur="4 مراحل میں آن لائن ہو جائیں">4 steps</span></h2>
 <div class="process">
-<article class="step reveal"><h3>Message karein</h3><p>WhatsApp par apni service select karke message bhejein.</p></article>
-<article class="step reveal"><h3>Details dein</h3><p>Business ki malumat, logo aur photos share karein.</p></article>
-<article class="step reveal"><h3>Hum banate hain</h3><p>Design tayyar karke aapko dikhaya jata hai.</p></article>
-<article class="step reveal"><h3>Live ho jayein</h3><p>Website live, card share, ad publish — customer ana shuru.</p></article>
+<article class="step reveal"><h3 data-en="Message us" data-ur="پیغام بھیجیں">Message us</h3><p data-en="Select your service and message us on WhatsApp." data-ur="واٹس ایپ پر اپنی خدمت منتخب کر کے پیغام بھیجیں۔">Select your service and message us on WhatsApp.</p></article>
+<article class="step reveal"><h3 data-en="Share details" data-ur="تفصیل دیں">Share details</h3><p data-en="Share your business details, logo and photos." data-ur="کاروبار کی معلومات، لوگو اور تصاویر شیئر کریں۔">Share your business details, logo and photos.</p></article>
+<article class="step reveal"><h3 data-en="We build it" data-ur="ہم بناتے ہیں">We build it</h3><p data-en="The design is prepared and shown to you." data-ur="ڈیزائن تیار کر کے آپ کو دکھایا جاتا ہے۔">The design is prepared and shown to you.</p></article>
+<article class="step reveal"><h3 data-en="Go live" data-ur="لائیو ہو جائیں">Go live</h3><p data-en="You become visible online — and contacting you becomes easy for customers." data-ur="آپ آن لائن نظر آنا شروع — گاہک کے لیے رابطہ آسان۔">You become visible online — and contacting you becomes easy for customers.</p></article>
 </div></div></section>
 
 <section class="soft" id="faq"><div class="wrap">
-<p class="kicker">FAQ</p><h2>Aksar poochhe janay walay <span>sawal</span></h2>
+<p class="kicker">FAQ</p>
+<h2><span data-en="Frequently asked" data-ur="اکثر پوچھے جانے والے" style="color:inherit">Frequently asked</span> <span data-en="questions" data-ur="سوالات">questions</span></h2>
 <div class="faq">
-<details><summary>Rs 3,999 wali website mein domain/hosting shamil hai?</summary><p>Nahi. Budget package mein custom domain/hosting shamil nahi hai, aur ye baat hum pehle din se saaf batate hain. Domain/hosting package ki details WhatsApp par milegi. Agar domain aur hosting dono chahiyein to Rs 7,999 wala package hai jismein pehle saal dono shamil hain.</p></details>
-<details><summary>Website kitne din mein tayyar hogi?</summary><p>Business details milne ke baad single-page website aam tor par 1–2 din mein live ho jati hai.</p></details>
-<details><summary>Kya mein baad mein website update karwa sakta hoon?</summary><p>Ji haan. Pehle saal 1 update free hai. Uske baad Budget package par extra update Rs 700–1,000 aur Domain+Hosting package par Rs 800–1,200 hai.</p></details>
-<details><summary>Digital Business Card kaise kaam karta hai?</summary><p>Ye ek clickable online card hai jismein aapka number, WhatsApp, email, photos aur logo hota hai. QR code ya link se share karein, customer ek tap mein aapse rabta kar sakta hai.</p></details>
-<details><summary>Bulk SMS software ke liye kya chahiye?</summary><p>Ek Windows PC aur ek Android phone. Phone USB ya Wi-Fi se PC se connect hota hai aur SMS aapke apne SIM package se jata hai. Software ke saath 1,000 free software credits milte hain.</p></details>
-<details><summary>Social Media Marketing ki price kya hai?</summary><p>Ye custom package hai kyunke har business ki zaroorat alag hoti hai. WhatsApp par apna page bhejein, hum munasib package bana kar dein ge.</p></details>
+<details><summary data-en="Does the Rs 3,999 website include domain/hosting?" data-ur="کیا 3,999 روپے والی ویب سائٹ میں ڈومین/ہوسٹنگ شامل ہے؟">Does the Rs 3,999 website include domain/hosting?</summary><p data-en="No. The Budget package does not include custom domain/hosting, and we say this clearly from day one. Details of the domain/hosting package are available on WhatsApp. If you want both domain and hosting, the Rs 7,999 package includes both for the first year." data-ur="نہیں۔ بجٹ پیکیج میں کسٹم ڈومین/ہوسٹنگ شامل نہیں ہے، اور یہ بات ہم پہلے دن سے واضح بتاتے ہیں۔ ڈومین/ہوسٹنگ پیکیج کی تفصیل واٹس ایپ پر ملے گی۔ اگر ڈومین اور ہوسٹنگ دونوں چاہئیں تو 7,999 روپے والا پیکیج ہے جس میں پہلے سال دونوں شامل ہیں۔">No. The Budget package does not include custom domain/hosting, and we say this clearly from day one. Details of the domain/hosting package are available on WhatsApp. If you want both domain and hosting, the Rs 7,999 package includes both for the first year.</p></details>
+<details><summary data-en="How long will the website take?" data-ur="ویب سائٹ کتنے دن میں تیار ہوگی؟">How long will the website take?</summary><p data-en="After receiving your business details, a single-page website usually goes live in 1–2 days." data-ur="کاروبار کی تفصیل ملنے کے بعد سنگل پیج ویب سائٹ عام طور پر 1 سے 2 دن میں لائیو ہو جاتی ہے۔">After receiving your business details, a single-page website usually goes live in 1–2 days.</p></details>
+<details><summary data-en="Can I get the website updated later?" data-ur="کیا میں بعد میں ویب سائٹ اپڈیٹ کروا سکتا ہوں؟">Can I get the website updated later?</summary><p data-en="Yes. One update is free in the first year. After that, extra updates are Rs 700–1,000 on the Budget package and Rs 800–1,200 on the Domain+Hosting package." data-ur="جی ہاں۔ پہلے سال ایک اپڈیٹ مفت ہے۔ اس کے بعد بجٹ پیکیج پر اضافی اپڈیٹ 700 تا 1,000 روپے اور ڈومین+ہوسٹنگ پیکیج پر 800 تا 1,200 روپے ہے۔">Yes. One update is free in the first year. After that, extra updates are Rs 700–1,000 on the Budget package and Rs 800–1,200 on the Domain+Hosting package.</p></details>
+<details><summary data-en="How does the Digital Business Card work?" data-ur="ڈیجیٹل بزنس کارڈ کیسے کام کرتا ہے؟">How does the Digital Business Card work?</summary><p data-en="It is a clickable online card with your number, WhatsApp, email, photos and logo. Share it by QR code or link, and customers can contact you in one tap." data-ur="یہ ایک کلک ایبل آن لائن کارڈ ہے جس میں آپ کا نمبر، واٹس ایپ، ای میل، تصاویر اور لوگو ہوتا ہے۔ کیو آر کوڈ یا لنک سے شیئر کریں، گاہک ایک ٹیپ میں آپ سے رابطہ کر سکتا ہے۔">It is a clickable online card with your number, WhatsApp, email, photos and logo. Share it by QR code or link, and customers can contact you in one tap.</p></details>
+<details><summary data-en="What do I need for the Bulk SMS software?" data-ur="بلک ایس ایم ایس سافٹ ویئر کے لیے کیا چاہیے؟">What do I need for the Bulk SMS software?</summary><p data-en="One Windows PC and one Android phone. The phone connects to the PC by USB or Wi-Fi and SMS goes from your own SIM package. The software includes 1,000 free software credits." data-ur="ایک ونڈوز پی سی اور ایک اینڈرائیڈ فون۔ فون یو ایس بی یا وائی فائی سے پی سی سے جڑتا ہے اور ایس ایم ایس آپ کے اپنے سم پیکیج سے جاتا ہے۔ سافٹ ویئر کے ساتھ 1,000 مفت سافٹ ویئر کریڈٹس ملتے ہیں۔">One Windows PC and one Android phone. The phone connects to the PC by USB or Wi-Fi and SMS goes from your own SIM package. The software includes 1,000 free software credits.</p></details>
+<details><summary data-en="What is the price of Social Media Marketing?" data-ur="سوشل میڈیا مارکیٹنگ کی قیمت کیا ہے؟">What is the price of Social Media Marketing?</summary><p data-en="It is a custom package because every business has different needs. Send us your page on WhatsApp and we will make a suitable package for you." data-ur="یہ کسٹم پیکیج ہے کیونکہ ہر کاروبار کی ضرورت الگ ہوتی ہے۔ واٹس ایپ پر اپنا پیج بھیجیں، ہم مناسب پیکیج بنا کر دیں گے۔">It is a custom package because every business has different needs. Send us your page on WhatsApp and we will make a suitable package for you.</p></details>
 </div></div></section>
 
 <section id="order"><div class="wrap">
 <div class="order reveal">
 <div>
-<p class="kicker" style="text-align:left">Start today</p>
-<h2>Apna business online lane ke liye tayyar hain?</h2>
-<p>Form bharein, ye seedha hamare WhatsApp par message bana kar bhej dega. Ya seedha number par message kar dein.</p>
-<p class="contact-line">WhatsApp: <b>0370 3842554</b><br>Instagram: <b>@khanology1</b><br>Location: <b>Lahore, Pakistan</b></p>
+<p class="kicker" style="text-align:start" data-en="Start today" data-ur="آج ہی شروع کریں">Start today</p>
+<h2 data-en="Ready to take your business online?" data-ur="اپنا کاروبار آن لائن لانے کے لیے تیار ہیں؟">Ready to take your business online?</h2>
+<p data-en="Fill the form and it will open a ready message on our WhatsApp. Or message the number directly." data-ur="فارم بھریں، یہ سیدھا ہمارے واٹس ایپ پر پیغام بنا کر بھیج دے گا۔ یا سیدھا نمبر پر پیغام کر دیں۔">Fill the form and it will open a ready message on our WhatsApp. Or message the number directly.</p>
+<p class="contact-line">WhatsApp: <b>0370 3842554</b><br>Instagram: <b>@khanology1</b><br><span data-en="Location:" data-ur="مقام:">Location:</span> <b>Lahore, Pakistan</b></p>
+<img src="images/ugc.webp" width="900" height="600" loading="lazy" alt="Creator recording a product video for a business">
 </div>
 <form onsubmit="sendLead(event)">
-<input id="name" placeholder="Apka naam *" required autocomplete="name">
-<input id="biz" placeholder="Business ka naam" autocomplete="organization">
-<select id="service">
+<input id="name" required autocomplete="name" placeholder="Your name *" data-ph-en="Your name *" data-ph-ur="آپ کا نام *">
+<input id="biz" autocomplete="organization" placeholder="Business name" data-ph-en="Business name" data-ph-ur="کاروبار کا نام">
+<select id="service" aria-label="Service">
 <option>Budget Website — Rs 3,999</option>
 <option>Domain + Hosting Website — Rs 7,999</option>
 <option>Digital Business Card — Rs 1,199</option>
@@ -200,30 +326,53 @@ footer{background:#08080b;color:#b9bbc4;padding:54px 0 96px}.foot{display:grid;g
 <option>Social Media Marketing — Custom</option>
 <option>Complete Online Setup</option>
 </select>
-<textarea id="msg" rows="3" placeholder="Apne business ke baare mein kuch batayein (optional)"></textarea>
-<button class="btn green" type="submit">WhatsApp Par Order Bhejein</button>
+<textarea id="msg" rows="3" placeholder="Tell us a little about your business (optional)" data-ph-en="Tell us a little about your business (optional)" data-ph-ur="اپنے کاروبار کے بارے میں کچھ بتائیں (اختیاری)"></textarea>
+<button class="btn green" type="submit" data-en="Send Order on WhatsApp" data-ur="واٹس ایپ پر آرڈر بھیجیں">Send Order on WhatsApp</button>
 </form>
 </div></div></section>
 </main>
 
 <footer><div class="wrap foot">
 <div><div class="logo" style="color:#fff"><strong><span>K</span>HANOLOGY</strong><small>DIGITAL PRODUCTS &amp; SERVICES</small></div>
-<p style="margin-top:16px">Pakistani small businesses ko online grow karne mein madad — websites, digital cards, UGC ads aur social media marketing.</p></div>
-<div><h4>Services</h4><a href="#services">Websites</a><a href="#services">Digital Business Cards</a><a href="#services">UGC Video Ads</a><a href="#services">Bulk SMS Sender</a><a href="#services">Social Media Marketing</a></div>
-<div><h4>Contact</h4><a href="https://wa.me/923703842554">WhatsApp: 0370 3842554</a><a href="https://wa.me/c/923703842554">WhatsApp Catalog</a><a href="https://www.instagram.com/khanology1/">Instagram @khanology1</a><a href="#faq">FAQ</a></div>
+<p style="margin-top:16px" data-en="Helping Pakistani small businesses grow online — websites, digital cards, UGC ads and social media marketing." data-ur="پاکستانی چھوٹے کاروباروں کو آن لائن بڑھنے میں مدد — ویب سائٹس، ڈیجیٹل کارڈز، یو جی سی اشتہارات اور سوشل میڈیا مارکیٹنگ۔">Helping Pakistani small businesses grow online — websites, digital cards, UGC ads and social media marketing.</p></div>
+<div><h4 data-en="Services" data-ur="خدمات">Services</h4><a href="#services" data-en="Websites" data-ur="ویب سائٹس">Websites</a><a href="#services" data-en="Digital Business Cards" data-ur="ڈیجیٹل بزنس کارڈز">Digital Business Cards</a><a href="#services" data-en="UGC Video Ads" data-ur="یو جی سی ویڈیو اشتہارات">UGC Video Ads</a><a href="#services">Bulk SMS Sender</a><a href="#services" data-en="Social Media Marketing" data-ur="سوشل میڈیا مارکیٹنگ">Social Media Marketing</a></div>
+<div><h4 data-en="Contact" data-ur="رابطہ">Contact</h4><a href="https://wa.me/923703842554">WhatsApp: 0370 3842554</a><a href="https://wa.me/c/923703842554" data-en="WhatsApp Catalog" data-ur="واٹس ایپ کیٹلاگ">WhatsApp Catalog</a><a href="https://www.instagram.com/khanology1/">Instagram @khanology1</a><a href="#faq">FAQ</a></div>
 </div>
-<div class="wrap" style="border-top:1px solid #222;margin-top:36px;padding-top:22px;font-size:14px">© 2026 Khanology Digital Solutions. All rights reserved.</div>
+<div class="wrap" style="border-top:1px solid #222;margin-top:36px;padding-top:22px;font-size:14px">© 2026 Khanology Digital Solutions. <span data-en="All rights reserved." data-ur="جملہ حقوق محفوظ ہیں۔">All rights reserved.</span></div>
 </footer>
 
-<div class="sticky-cta"><a href="#pricing">Prices</a><a href="https://wa.me/923703842554">WhatsApp Order</a></div>
+<div class="sticky-cta"><a href="#pricing" data-en="Prices" data-ur="قیمتیں">Prices</a><a href="https://wa.me/923703842554" data-en="WhatsApp Order" data-ur="واٹس ایپ آرڈر">WhatsApp Order</a></div>
 
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+var TICKER={
+en:['Single-Page Website Rs 3,999','Digital Business Card Rs 1,199','UGC Video Ad Rs 1,199','Khanetic Bulk SMS Rs 4,999','Domain + Hosting Rs 7,999','Social Media Marketing — Custom'],
+ur:['سنگل پیج ویب سائٹ 3,999 روپے','ڈیجیٹل بزنس کارڈ 1,199 روپے','یو جی سی ویڈیو اشتہار 1,199 روپے','خانیٹک بلک ایس ایم ایس 4,999 روپے','ڈومین + ہوسٹنگ 7,999 روپے','سوشل میڈیا مارکیٹنگ — کسٹم']};
+function renderTicker(lang){
+  var items=TICKER[lang].map(function(t){return '<span>'+t+'</span><i>✦</i>'}).join('');
+  document.getElementById('ticker').innerHTML=items+items;
+}
+function setLang(lang){
+  document.documentElement.lang=lang;
+  document.documentElement.dir=(lang==='ur')?'rtl':'ltr';
+  document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.dataset[lang];});
+  document.querySelectorAll('[data-ph-en]').forEach(function(el){el.placeholder=(lang==='ur')?el.dataset.phUr:el.dataset.phEn;});
+  document.getElementById('btn-en').classList.toggle('active',lang==='en');
+  document.getElementById('btn-ur').classList.toggle('active',lang==='ur');
+  document.title=(lang==='ur')?'خانالوجی ڈیجیٹل سلوشنز | پاکستان میں ویب سائٹ ڈیزائن، ڈیجیٹل کارڈز اور یو جی سی اشتہارات':'Khanology Digital Solutions | Website Design, Digital Cards & UGC Ads in Pakistan';
+  renderTicker(lang);
+  try{localStorage.setItem('khanology-lang',lang);}catch(e){}
+}
+(function(){
+  var saved='en';
+  try{saved=localStorage.getItem('khanology-lang')||'en';}catch(e){}
+  setLang(saved==='ur'?'ur':'en');
+})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open');});});
 function sendLead(e){e.preventDefault();
-const text='Assalam-o-Alaikum Khanology!%0ANaam: '+encodeURIComponent(document.getElementById('name').value)+'%0ABusiness: '+encodeURIComponent(document.getElementById('biz').value)+'%0AService: '+encodeURIComponent(document.getElementById('service').value)+'%0AMessage: '+encodeURIComponent(document.getElementById('msg').value);
-window.open('https://wa.me/923703842554?text='+text,'_blank');}
+  var text='Assalam-o-Alaikum Khanology!%0ANaam: '+encodeURIComponent(document.getElementById('name').value)+'%0ABusiness: '+encodeURIComponent(document.getElementById('biz').value)+'%0AService: '+encodeURIComponent(document.getElementById('service').value)+'%0AMessage: '+encodeURIComponent(document.getElementById('msg').value);
+  window.open('https://wa.me/923703842554?text='+text,'_blank');}
 </script>
 </body>
 </html>
